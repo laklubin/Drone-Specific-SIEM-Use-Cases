@@ -1,0 +1,52 @@
+[
+  {
+    "id": "D1",
+    "name": "RF Control Link (C2 Uplink)",
+    "description": "The command-and-control radio link between operator/ground control station and the drone \u2014 the most attacked surface in UAS security, given how many commercial and DIY systems use unencrypted or weakly authenticated control protocols."
+  },
+  {
+    "id": "D2",
+    "name": "GPS / GNSS Navigation",
+    "description": "Satellite navigation used for autonomous flight, waypoint navigation, and return-to-home \u2014 vulnerable to spoofing and jamming that can redirect or ground a drone without any RF control-link compromise at all."
+  },
+  {
+    "id": "D3",
+    "name": "Camera / Payload Sensor",
+    "description": "The onboard imaging and sensor payload \u2014 a target both for feed interception (privacy/intelligence loss) and for physical/optical spoofing of what the sensor perceives."
+  },
+  {
+    "id": "D4",
+    "name": "Telemetry Downlink",
+    "description": "Flight state data (position, battery, altitude, health) streamed from drone to ground station \u2014 used both for operational awareness and, if compromised, for reconnaissance or false-status injection."
+  },
+  {
+    "id": "D5",
+    "name": "5G / LTE / Private 5G / Satellite Backhaul",
+    "description": "The cellular or satellite link carrying video, telemetry, and control traffic beyond radio line-of-sight \u2014 extends the attack surface into the carrier/operator network the drone depends on."
+  },
+  {
+    "id": "D6",
+    "name": "Edge Gateway",
+    "description": "The field-deployed aggregation point between the drone/backhaul link and Mission Control \u2014 a high-value pivot point since it typically has trust relationships with both the drone fleet and the core network."
+  },
+  {
+    "id": "D7",
+    "name": "Mission Control Core",
+    "description": "The operator platform coordinating fleet tasking, flight authorization, and airspace deconfliction \u2014 compromise here has fleet-wide blast radius rather than single-drone impact."
+  },
+  {
+    "id": "D8",
+    "name": "AI Analytics Pipeline",
+    "description": "Onboard or ground-side computer-vision and autonomy models processing camera/sensor data for detection, tracking, or autonomous decision-making \u2014 a target for adversarial-input and model-poisoning attacks."
+  },
+  {
+    "id": "D9",
+    "name": "Video Platform / VMS",
+    "description": "The video management system storing, distributing, and archiving drone-captured footage \u2014 a target for both unauthorized access to sensitive footage and tampering with stored evidence."
+  },
+  {
+    "id": "D10",
+    "name": "Cloud Integration",
+    "description": "Cloud services backing fleet management, data storage, and third-party integrations \u2014 extends the trust boundary beyond infrastructure the operator directly controls."
+  }
+]
